@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TikTok Balance Demo</title>
+<style>
+body{font-family:Arial;background:#f5f5f5;padding:15px}
+.card{background:white;padding:20px;border-radius:14px}
+.balance{background:#222;color:white;padding:20px;border-radius:12px}
+.coins{font-size:30px;font-weight:bold}
+.demo{color:#fe2c55;font-weight:bold}
+button{background:#fe2c55;color:white;padding:12px;border:0;border-radius:8px}
+input{padding:12px;width:80%}
+</style>
+</head>
+<body>
+<div class="card">
+<h2>🎵 TikTok Balance</h2>
+<p class="demo">DEMO - NOT REAL COINS</p>
+<div class="balance">
+<p>Coins</p>
+<div class="coins" id="coins">13314</div>
+<p>LIVE rewards</p>
+<h3>$0</h3>
+</div>
+<h3>Change Demo Coins</h3>
+<input id="amount" type="number" value="13314">
+<br><br>
+<button onclick="document.getElementById('coins').innerText=document.getElementById('amount').value">Update Coins</button>
+<h3>Services</h3>
+<p>Transactions</p>
+<p>Help & Feedback</p>
+</div>
+</body>
+</html>
